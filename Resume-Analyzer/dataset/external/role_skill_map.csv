@@ -1,0 +1,180 @@
+Accountant,Accounting
+Accountant,Attention to Detail
+Accountant,Bookkeeping
+Accountant,Excel
+Accountant,Financial Reporting
+Accountant,Taxation
+Advocate,Argumentation
+Advocate,Case Analysis
+Advocate,Communication
+Advocate,Documentation
+Advocate,Drafting
+Advocate,Legal Research
+Agriculture,Crop Management
+Agriculture,Equipment Handling
+Agriculture,Farm Operations
+Agriculture,Planning
+Agriculture,Problem Solving
+Agriculture,Soil Analysis
+Apparel,Creativity
+Apparel,Fashion Design
+Apparel,Merchandising
+Apparel,Production Planning
+Apparel,Textile Knowledge
+Apparel,Trend Analysis
+Arts,Communication
+Arts,Creativity
+Arts,Portfolio Development
+Arts,Presentation
+Arts,Teamwork
+Arts,Visual Design
+Automobile,Diagnostics
+Automobile,Problem Solving
+Automobile,Repair
+Automobile,Safety
+Automobile,Technical Skills
+Automobile,Vehicle Maintenance
+Aviation,Communication
+Aviation,Documentation
+Aviation,Problem Solving
+Aviation,Safety Procedures
+Aviation,Teamwork
+Aviation,Technical Knowledge
+BPO,CRM
+BPO,Communication
+BPO,Customer Service
+BPO,Email Support
+BPO,Problem Solving
+BPO,Voice Process
+Banking,Cash Handling
+Banking,Communication
+Banking,Compliance
+Banking,Customer Service
+Banking,Financial Products
+Banking,KYC
+Business Development,Client Relationship
+Business Development,Communication
+Business Development,Lead Generation
+Business Development,Market Research
+Business Development,Negotiation
+Business Development,Sales Strategy
+Chef,Food Preparation
+Chef,Hygiene
+Chef,Inventory Management
+Chef,Kitchen Management
+Chef,Menu Planning
+Chef,Teamwork
+Construction,AutoCAD
+Construction,Project Planning
+Construction,Safety Compliance
+Construction,Site Supervision
+Construction,Team Coordination
+Construction,Technical Knowledge
+Consultant,Analysis
+Consultant,Client Management
+Consultant,Communication
+Consultant,Presentation
+Consultant,Problem Solving
+Consultant,Strategy
+Data Analyst,Data Visualization
+Data Analyst,Excel
+Data Analyst,Pandas
+Data Analyst,Power BI
+Data Analyst,Python
+Data Analyst,SQL
+Data Analyst,Statistics
+Data Analyst,Tableau
+Data Scientist,Data Analysis
+Data Scientist,Deep Learning
+Data Scientist,Machine Learning
+Data Scientist,NumPy
+Data Scientist,Pandas
+Data Scientist,Python
+Data Scientist,SQL
+Data Scientist,Statistics
+Data Scientist,TensorFlow
+Designer,Branding
+Designer,Creativity
+Designer,Illustrator
+Designer,Photoshop
+Designer,Typography
+Designer,UI UX
+Digital Media,Branding
+Digital Media,Communication
+Digital Media,Content Creation
+Digital Media,Graphic Design
+Digital Media,Social Media
+Digital Media,Video Editing
+Engineering,AutoCAD
+Engineering,Communication
+Engineering,Mathematics
+Engineering,Problem Solving
+Engineering,Project Management
+Engineering,Technical Drawing
+Finance,Accounting
+Finance,Budgeting
+Finance,Communication
+Finance,Excel
+Finance,Financial Analysis
+Finance,Reporting
+Fitness,Client Coaching
+Fitness,Communication
+Fitness,First Aid
+Fitness,Fitness Training
+Fitness,Nutrition
+Fitness,Workout Planning
+HR,Communication
+HR,Employee Relations
+HR,HR Policies
+HR,Onboarding
+HR,Payroll
+HR,Recruitment
+Healthcare,Clinical Support
+Healthcare,Communication
+Healthcare,First Aid
+Healthcare,Medical Terminology
+Healthcare,Patient Care
+Healthcare,Record Keeping
+Information Technology,Hardware
+Information Technology,Linux
+Information Technology,Networking
+Information Technology,Security
+Information Technology,Software
+Information Technology,Technical Support
+Information Technology,Troubleshooting
+Information Technology,Windows
+Machine Learning Engineer,API
+Machine Learning Engineer,Deep Learning
+Machine Learning Engineer,Docker
+Machine Learning Engineer,MLOps
+Machine Learning Engineer,Machine Learning
+Machine Learning Engineer,PyTorch
+Machine Learning Engineer,Python
+Machine Learning Engineer,SQL
+Machine Learning Engineer,TensorFlow
+Public Relations,Branding
+Public Relations,Communication
+Public Relations,Event Management
+Public Relations,Media Relations
+Public Relations,Press Release Writing
+Public Relations,Social Media
+Sales,CRM
+Sales,Communication
+Sales,Customer Relationship Management
+Sales,Lead Generation
+Sales,Negotiation
+Sales,Sales Reporting
+Software Engineer,API
+Software Engineer,DSA
+Software Engineer,Django
+Software Engineer,Git
+Software Engineer,Java
+Software Engineer,OOP
+Software Engineer,Python
+Software Engineer,SQL
+Teacher,Classroom Management
+Teacher,Communication
+Teacher,Curriculum Development
+Teacher,Lesson Planning
+Teacher,Microsoft Office
+Teacher,Student Assessment

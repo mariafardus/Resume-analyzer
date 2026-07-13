@@ -1,0 +1,11 @@
+skill,priority,category,reason
+Python,High,Programming,Core programming skill used across technical roles
+SQL,High,Data,Essential for querying and managing structured data
+Machine Learning,High,Data,Important for predictive modeling and intelligent systems
+Deep Learning,Medium,Data,Useful for neural network and advanced AI applications
+Power BI,Medium,Data,Helpful for dashboarding and business reporting
+Communication,High,General,Important for collaboration and presenting ideas clearly
+Git,Medium,Programming,Important for version control and team collaboration
+TensorFlow,Medium,Data,Useful for deep learning model development
+PyTorch,Medium,Data,Useful for experimentation and applied deep learning
+Project Management,Medium,Business,Important for planning and execution of work
